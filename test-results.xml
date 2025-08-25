@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-26T04:43:18 IST" name="Test Suite for API Testing Project" finished-at="2025-08-26T04:43:35 IST" duration-ms="17031">
+    <groups>
+      <group name="API Testing">
+        <method signature="testCase_API_01.TestCase01()[pri:0, instance:qtriptest.APITests.testCase_API_01@5b799640]" name="TestCase01" class="qtriptest.APITests.testCase_API_01"/>
+        <method signature="testCase_API_02.TestCase02()[pri:0, instance:qtriptest.APITests.testCase_API_02@239a307b]" name="TestCase02" class="qtriptest.APITests.testCase_API_02"/>
+        <method signature="testCase_API_03.TestCase03()[pri:0, instance:qtriptest.APITests.testCase_API_03@2a8448fa]" name="TestCase03" class="qtriptest.APITests.testCase_API_03"/>
+        <method signature="testCase_API_04.TestCase04()[pri:0, instance:qtriptest.APITests.testCase_API_04@6f204a1a]" name="TestCase04" class="qtriptest.APITests.testCase_API_04"/>
+      </group> <!-- API Testing -->
+    </groups>
+    <test started-at="2025-08-26T04:43:18 IST" name="Test Cases for API Testing Project" finished-at="2025-08-26T04:43:35 IST" duration-ms="17031">
+      <class name="qtriptest.APITests.testCase_API_01">
+        <test-method signature="TestCase01()[pri:0, instance:qtriptest.APITests.testCase_API_01@5b799640]" started-at="2025-08-26T04:43:18 IST" name="TestCase01" finished-at="2025-08-26T04:43:25 IST" duration-ms="7123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase01 -->
+      </class> <!-- qtriptest.APITests.testCase_API_01 -->
+      <class name="qtriptest.APITests.testCase_API_02">
+        <test-method signature="TestCase02()[pri:0, instance:qtriptest.APITests.testCase_API_02@239a307b]" started-at="2025-08-26T04:43:25 IST" name="TestCase02" finished-at="2025-08-26T04:43:26 IST" duration-ms="1106" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase02 -->
+      </class> <!-- qtriptest.APITests.testCase_API_02 -->
+      <class name="qtriptest.APITests.testCase_API_03">
+        <test-method signature="TestCase03()[pri:0, instance:qtriptest.APITests.testCase_API_03@2a8448fa]" started-at="2025-08-26T04:43:26 IST" name="TestCase03" finished-at="2025-08-26T04:43:32 IST" duration-ms="6047" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase03 -->
+      </class> <!-- qtriptest.APITests.testCase_API_03 -->
+      <class name="qtriptest.APITests.testCase_API_04">
+        <test-method signature="TestCase04()[pri:0, instance:qtriptest.APITests.testCase_API_04@6f204a1a]" started-at="2025-08-26T04:43:32 IST" name="TestCase04" finished-at="2025-08-26T04:43:35 IST" duration-ms="2648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestCase04 -->
+      </class> <!-- qtriptest.APITests.testCase_API_04 -->
+    </test> <!-- Test Cases for API Testing Project -->
+  </suite> <!-- Test Suite for API Testing Project -->
+</testng-results>
